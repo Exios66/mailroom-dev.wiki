@@ -1,15 +1,15 @@
-# HF corpus — docclass-merged
+# HF corpus — mailroom-corpus
 
 The corpus family is published on the
 [Lucus-Morningstar HF org](https://huggingface.co/Lucius-Morningstar) via
 the **centralized** helpers in
 `packages/mailroom-corpus-eda/src/mailroom_eda/` — never ad-hoc upload code.
 
-## docclass-merged (verified 2026-08-31, HUB-013/012)
+## mailroom-corpus (verified 2026-08-31, HUB-013/012; renamed from `docclass-merged` 2026-09-02)
 
 | Fact | Value |
 | --- | --- |
-| Dataset | [Lucius-Morningstar/docclass-merged](https://huggingface.co/datasets/Lucius-Morningstar/docclass-merged) |
+| Dataset | [Lucius-Morningstar/mailroom-corpus](https://huggingface.co/datasets/Lucius-Morningstar/mailroom-corpus) |
 | Schema | **v7** (issue #5 intent hydration) |
 | Rows | **1,650** — insurance_claim 600 · contract 509 · correspondence 350 · merger_agreement 152 · corporate_record 39 |
 | Configs | `default` (blind, 4 cols) + `ground_truth` (27-key GT schema incl. intent provenance) |
